@@ -1,2 +1,0 @@
-dataset_rows,dataset_columns,detected_datetime_column,detected_target_column,forecast_horizon_days,random_forest_test_rmse,random_forest_test_mae
-29531,32,Date,AQI,30,1.6559450000000007,0.6163333333333327
