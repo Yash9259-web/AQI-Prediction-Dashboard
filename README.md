@@ -36,7 +36,12 @@ Python · pandas · NumPy · scikit-learn · Matplotlib · Power BI
 
 ![KPI Summary](images/dashboard_kpi_summary.jpg)
 
-## Project Structure
+## Demo Video
+
+
+https://github.com/user-attachments/assets/60ec1d7e-9c36-475c-ae0d-96272e538d35
+
+
 
 ## Project Structure
 
